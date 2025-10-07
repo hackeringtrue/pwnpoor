@@ -1,0 +1,4 @@
+pwntools>=4.10.0
+capstone>=5.0.0
+pyelftools>=0.29
+rich>=13.0.0

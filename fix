@@ -1,0 +1,1 @@
+File "/home/k1k0/pwn.tools/pwn_analyzer.py", line 360, in disassemble_text data = text_section.data() File "/home/k1k0/.local/lib/python3.13/site-packages/elftools/elf/sections.py", line 104, in data self.stream.seek(self['sh_offset']) ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^ ValueError: seek of closed file
